@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+.env
+.env.*
+
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+transcripts.txt
+*_transcript.txt
+*_transcripts.txt
+sample_transcript*.txt
